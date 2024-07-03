@@ -1,6 +1,6 @@
 Scene Management is very important in Unity.
 
-## How Scenes work
+### How Scenes work
 Each scene basically functions as its own independent game, so most things are not preserved between scenes. However, [playerprefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) and other things written to the disk (like saves) are preserved. See the [Unity SceneManager](https://docs.unity3d.com/ScriptReference/SceneManagement.SceneManager.html) for more details on manipulating scenes in code.
 
 ### Merge Conflicts
